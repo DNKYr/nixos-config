@@ -65,6 +65,11 @@
     # Livestream
     obs-studio
 
+    # Image Editing
+    krita # painting / drawing
+    gimp # general raster editing & photo retouching
+    pixelorama # pixel art (sprites, tilesets, animation)
+
     #Niri Dependency
     glibc
     wayland
