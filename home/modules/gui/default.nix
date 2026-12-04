@@ -11,6 +11,9 @@
     ./claude-desktop.nix
     ./magpie.nix
     ./panim.nix
+    # ./zikaron.nix
+    ./galeed.nix
+    ./eravon.nix
   ];
 
   # Forward Bluetooth AVRCP commands (headphone buttons) to MPRIS media players
