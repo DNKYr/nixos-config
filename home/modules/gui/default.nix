@@ -73,6 +73,10 @@
     gimp # general raster editing & photo retouching
     pixelorama # pixel art (sprites, tilesets, animation)
 
+    # Video Editing
+    shotcut # timeline video editor
+    ffmpeg # CLI convert / trim / compress
+
     #Niri Dependency
     glibc
     wayland
